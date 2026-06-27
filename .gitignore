@@ -1,0 +1,8 @@
+.vscode/
+*.exe
+*.out
+*.o
+passengers.txt
+tickets.txt
+stations.txt
+trains.txt
